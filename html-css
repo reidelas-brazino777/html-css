@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Projeto Git</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            max-width: 450px;
+            border-top: 5px solid #2ecc71;
+        }
+        h1 { color: #2c3e50; font-size: 1.8rem; }
+        p { color: #7f8c8d; line-height: 1.6; }
+        ul { color: #34495e; padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: #2ecc71;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Iniciando no GitHub</h1>
+        <p>Este arquivo foi criado para demonstrar conhecimentos básicos de HTML, CSS e versionamento de código.</p>
+        
+        <ul>
+            <li>Criação de repositórios</li>
+            <li>Commits e Push</li>
+            <li>Estilização básica</li>
+        </ul>
+
+        <a href="https://github.com" target="_blank">Explorar o GitHub</a>
+    </div>
+
+</body>
+</html>
